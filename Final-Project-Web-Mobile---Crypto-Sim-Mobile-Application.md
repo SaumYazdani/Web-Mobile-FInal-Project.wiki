@@ -60,6 +60,6 @@ Finally, the values are returned to screen 2 for calculations.
 
 ![sc23](https://github.com/SaumYazdani/Web-Mobile-FInal-Project/blob/main/output%20screenshots/p7.PNG)
 
-Account overview page after purchasing $45,000 in bitcoin and selling .017285 of it (to get an eve .8). Statistics are updated.
+Account overview page after purchasing $45,000 in bitcoin and selling .017285 of it (to get an even .8). Statistics are updated.
 
 [Final Project Video Presentation Link](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d9527335-ec18-4c01-82ab-ad250029a102)
