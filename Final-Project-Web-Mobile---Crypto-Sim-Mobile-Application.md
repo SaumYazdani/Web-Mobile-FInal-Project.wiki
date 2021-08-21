@@ -18,7 +18,7 @@ Screen 2 is where the user selects how much money they would like to tart invest
 
 ![sc2](https://github.com/SaumYazdani/Web-Mobile-FInal-Project/blob/main/output%20screenshots/p2.PNG)
 
-The Output
+**The Output**
 
 ![sc1c](https://github.com/SaumYazdani/Web-Mobile-FInal-Project/blob/main/code%20screnshots/screen1%20logic.PNG)
 
