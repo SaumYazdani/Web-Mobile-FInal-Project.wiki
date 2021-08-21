@@ -1,3 +1,7 @@
+**Team Members:**
+
+Saum Yazdani (Team Leader), Ravi Teja, Harshitha Challa
+
 **Objective:**
 
  For our final project, we decided to create a crypto trading app that simulates trading Bitcoin. The goal is to train the user to invest their money more efficiently - the app requires no fiat money to be spent. 
